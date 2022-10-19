@@ -16,7 +16,7 @@ Pour l'installer, exécuter la commande `composer require doctrine/dbal`
 ### Connexion à la base de données (voir <a href="https://github.com/HE-Arc/slides-devweb/wiki/Comment-utiliser-les-containers-laravel#connexion-%C3%A0-la-base-de-donn%C3%A9es" target="_blank">doc</a>)
 - `sudo su`
 - `cd /root/config-mount`
-- `cat mysql-database` *(faire pareil pour `mysql-password` `mysql-database` `mysql-host` `mysql-port` `mysql-user`, mettre le contenu dans le .env qui est sous `project/vapeur`, faire `ls -las` pour l'afficher vu que c'est un fichier qui commence par `.`)*
+- `cat mysql-database` *(faire pareil pour `mysql-password` `mysql-host` `mysql-port` `mysql-user`, mettre le contenu dans le .env qui est sous `project/vapeur`, faire `ls -las` pour l'afficher vu que c'est un fichier qui commence par `.`)*
 - `cd /root/secret-mount`
 - `cat secret-mount` *(mettre le contenu dans .env)*
 - dans le `.env` changer `APP_ENV` à `production`
