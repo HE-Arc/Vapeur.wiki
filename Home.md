@@ -24,5 +24,5 @@ __Encadrants__
 * <a href="" target="_blank">Vidéo de démonstration</a>
 * <a href="" target="_blank">Exécutable final</a>
 * <a href="" target="_blank">Rapport</a>
-* <a href="" target="_blank">manuel du développeur</a>
+* [manuel du développeur](manuel-du-developpeur)
 * <a href="" target="_blank">manuel de l'utilisateur</a>
