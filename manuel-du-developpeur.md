@@ -12,7 +12,7 @@ Pour l'installer, exécuter la commande `composer require doctrine/dbal`
 - `git clone git@github.com:HE-Arc/Vapeur.git`
 - aller sous `/etc/nginx/sites-enabled/default` et modifier la variable root avec `/home/laravel/project/vapeur/public`
 
-#### Connexion à la base de données
+#### Connexion à la base de données (voir <a href="https://github.com/HE-Arc/slides-devweb/wiki/Comment-utiliser-les-containers-laravel#connexion-%C3%A0-la-base-de-donn%C3%A9es" target="_blank">doc</a>)
 - `sudo su`
 - `cd /root/config-mount`
 - `cat mysql-database` (faire pareil pour les autres, pour savoir ce qu'il y a dedans et mettre ça dans .env qui est sous `project/vapeur`, faire `ls -las` pour l'afficher vu que c'est un fichier qui commence par `.`)
