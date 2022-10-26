@@ -7,6 +7,7 @@ Pour l'installer, exécuter la commande `composer require doctrine/dbal`
 ### Connection, configuration des droits et 1er clone
 - `ssh laravel@00.00.00.00 -p0000`
 - créer clé ssh `ssh-keygen` *(à la racine, au ~)*
+- ajouter la clé publique générer sur Github (dans le projet Settings/Deploy keys)
 - `sudo chown laravel:www-data -R /home/laravel/project/vapeur` *(gestion des droits)*
 - `sudo chmod -R 770 /home/laravel/project/vapeur` *(gestion des droits)*
 - `sudo chmod -R 775 /home/laravel/project/vapeur/public` *(gestion des droits)*
