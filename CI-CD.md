@@ -31,3 +31,7 @@ Un script envoy se découpe en plusieurs parties, qui sont découpé en utilisan
 la directive setup permet de configuré le serveur envoy et la directive server crée une liste de serveur à utiliser.
 
 Les tâches (task) sont regroupé en procedure (story). Chaque élément peut être appelé via la commande 'php envoy run "name"'. Ce qui permet de bien séparé les tâches pour amélioré la maintenabilité. L'usage d'envoy en lieu et place d'une connexion ssh native permet une meilleure segmentation des tâches, ainsi qu'un meilleures portabilité si le moteur CI/CD change au cours du projet.
+
+## StyleCI
+
+L'ajout de [StyleCI](https://styleci.io/) permet de garantir un certain niveau de qualité de code. Un pull-request est proposé après chaque push afin de soigner les convention de codage de manière automatisée.
