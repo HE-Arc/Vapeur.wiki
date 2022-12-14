@@ -14,6 +14,7 @@ __Encadrants__
 ## Conception
 - [Schémas](Schemas)
 - [Routes](Routes)
+* [Maquettes](Maquettes)
 
 ## Délivrables
 * [CI/CD](ci-cd)
