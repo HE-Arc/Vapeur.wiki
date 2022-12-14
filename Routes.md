@@ -18,7 +18,3 @@
 | register | UserController | register | GET |
 | registerInput | UserController | registerInput | POST |
 | logout | UserController | logout | GET |
-
-Route::resource('games', GameController::class);
-Route::resource('genres', GenreController::class);
-Route::resource('favoris', FavorisController::class);
