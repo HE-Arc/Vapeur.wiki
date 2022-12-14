@@ -16,6 +16,7 @@ __Encadrants__
 - [Routes](Routes)
 
 ## Délivrables
+* [CI/CD](ci_cd)
 * <a href="">Slides</a>
 * <a href="" target="_blank">Vidéo de démonstration</a>
 * <a href="" target="_blank">Exécutable final</a>
