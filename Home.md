@@ -5,13 +5,11 @@ __Membres du groupe__
 * Cyrille Polier
 
 __Encadrants__
-* Alexander Wohlfahrt 
 * David Grunenwald
+* Alexander Wohlfahrt 
 
 ## Analyse
 - [Cahier des charges](Cahier-des-charges)
-- [Spécifications détaillées](Specifications-detaillees)
-- <a href="">Planning Gantt</a>
 
 ## Conception
 - [Maquette](Maquette)
