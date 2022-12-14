@@ -12,9 +12,6 @@ __Encadrants__
 - [Cahier des charges](Cahier-des-charges)
 
 ## Conception
-- [Maquette](Maquette)
-- [Use cases](Use-cases)
-- [Schéma de classe](Schéma-de-classe)
 - [Schémas](Schemas)
 
 ## Délivrables
