@@ -9,11 +9,11 @@ __Encadrants__
 * Alexander Wohlfahrt 
 
 ## Analyse
-- [Cahier des charges](Cahier-des-charges)
+* [Cahier des charges](Cahier-des-charges)
 
 ## Conception
-- [Schémas](Schemas)
-- [Routes](Routes)
+* [Schémas](Schemas)
+* [Routes](Routes)
 * [Maquettes](Maquettes)
 
 ## Délivrables
