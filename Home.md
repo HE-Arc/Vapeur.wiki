@@ -18,5 +18,5 @@ __Encadrants__
 
 ## Délivrables
 * [CI/CD](ci-cd)
-* [Slides](https://github.com/HE-Arc/Vapeur/files/10275582/Presentation.web.laravel.pptx)
-* [manuel du développeur](manuel-du-developpeur)
+* [Slides](https://github.com/HE-Arc/Vapeur/files/10275822/Presentation.pptx)
+* [Manuel du développeur](manuel-du-developpeur)
